@@ -22,7 +22,7 @@ class _SignupPageState extends State<SignupPage> {
     return Scaffold( // 👨 Parent
       appBar: AppBar(
         title: const Text('Join Us Today for the Cash Money!'),
-        backgroundColor: Colors.purple,
+        backgroundColor: Colors.blue,
       ),
       body: Padding(
         padding: const EdgeInsets.all(16.0),
@@ -68,7 +68,7 @@ class _SignupPageState extends State<SignupPage> {
                   if (!value.contains('@')) {
                     return 'Please enter a valid email';
                   }
-                  if (!value.contains('.com') || !value.contains('.gov') || !value.contains('.org')){}
+                  if (!value.contains('.com') || !value.contains('.gov') || !value.contains('.org')){
                     return 'Please enter a valid email';
                   }
                   return null;
